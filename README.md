@@ -14,17 +14,6 @@
 
 ---
 
-### 📌 Featured Projects
-
-| Project | What it is | Team |
-|---|---|---|
-| **[Demoblaze test suite](https://github.com/GabrielClarosGarcia/PracticaCalidadDemoblaze)** | Automated tests for an online store with Ruby, Cucumber, Capybara and Selenium | 3 people |
-| **[Quality analysis with SonarQube](https://github.com/Josue-Camacho/GestionDeLaBasura-Calidad)** | Issues found and fixed in a JavaScript app | 3 people |
-| **[Prison management API](https://github.com/Jpmaiz/tecWeb_final)** | REST API in C# and .NET 8 with JWT, tested in Postman | Team project |
-| **[PagoQR](https://github.com/Josue-Camacho/PagoQR)** | Android app for QR payments with Stripe and a Ktor backend | Individual |
-
----
-
 ### 🧪 Testing
 
 <p align="left">
