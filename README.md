@@ -31,6 +31,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-1B1F3B?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1B1F3B?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
   <img src="https://img.shields.io/badge/.NET-1B1F3B?style=for-the-badge&logo=dotnet&logoColor=8A6FE8" alt=".NET" />
   <img src="https://img.shields.io/badge/Python-1B1F3B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Kotlin-1B1F3B?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
