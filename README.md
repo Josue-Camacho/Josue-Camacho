@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8A6FE8&center=true&vCenter=true&width=750&lines=Web+Testing+%7C+API+Testing;Cucumber+%7C+Selenium+%7C+Postman" alt="Web testing, API testing, Cucumber, Selenium, Postman" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8A6FE8&center=true&vCenter=true&width=750&lines=Software+Testing+%7C+Backend+Development;Always+learning%2C+always+testing" alt="Software Testing | Backend Development. Always learning, always testing" />
 </p>
 
 ---
