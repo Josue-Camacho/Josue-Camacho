@@ -1,16 +1,15 @@
 <h1 align="center">Hi 👋, I'm Josue Camacho</h1>
 
 <h3 align="center">
-  Systems Engineering Student | Aspiring QA Engineer | Web & API Testing
+  Aspiring QA Engineer | Looking for a QA internship, open to backend roles
 </h3>
 
 <p align="center">
-  Studying at Universidad Católica Boliviana, in Cochabamba, Bolivia.<br>
-  I'm looking for a <b>QA internship</b>.
+  Systems Engineering student at Universidad Católica Boliviana, in Cochabamba, Bolivia.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8A6FE8&center=true&vCenter=true&width=750&lines=Looking+for+a+QA+internship;Web+Testing+%7C+API+Testing;Cucumber+%7C+Selenium+%7C+Postman" alt="Looking for a QA internship. Web testing, API testing, Cucumber, Selenium, Postman" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8A6FE8&center=true&vCenter=true&width=750&lines=Web+Testing+%7C+API+Testing;Cucumber+%7C+Selenium+%7C+Postman" alt="Web testing, API testing, Cucumber, Selenium, Postman" />
 </p>
 
 ---
