@@ -39,9 +39,3 @@
   <img src="https://img.shields.io/badge/Git-1B1F3B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-1B1F3B?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 </p>
-
----
-
-<p align="center">
-  See my <a href="https://github.com/search?q=author%3AJosue-Camacho+is%3Apr+is%3Amerged&type=pullrequests">merged pull requests</a> in team projects
-</p>
