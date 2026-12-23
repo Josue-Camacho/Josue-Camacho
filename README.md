@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Josue Camacho</h1>
 
 <h3 align="center">
-  Aspiring QA Engineer | Looking for a QA internship, open to backend roles
+  Systems Engineering Student
 </h3>
 
 <p align="center">
-  Systems Engineering student at Universidad Católica Boliviana, in Cochabamba, Bolivia.
+  Universidad Católica Boliviana · Cochabamba, Bolivia
 </p>
 
 <p align="center">
