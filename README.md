@@ -15,7 +15,7 @@
 
 ---
 
-### 🙋‍♂️ About Me
+### 📖 About Me
 
 - 🎓 Systems Engineering student at Universidad Católica Boliviana, in Cochabamba, Bolivia.
 - 🧪 I have written automated web tests with Cucumber and Selenium, and tested APIs with Postman.
